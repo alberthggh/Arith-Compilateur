@@ -1,0 +1,9 @@
+Algorithme ConversionSimple
+Variables
+  a, b : Entier;
+  m : Reel;
+Debut
+  Lire(a); Lire(b);
+  m <- (a + b) / 2;
+  Ecrire(m);
+Fin
