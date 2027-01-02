@@ -1,8 +1,0 @@
-Algorithme Priorites
-Variables
-  x, y, z, r : Reel;
-Debut
-  Lire(x); Lire(y); Lire(z);
-  r <- x + y * z - (x - y) / 2;
-  Ecrire(r);
-Fin
